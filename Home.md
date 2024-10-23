@@ -1061,7 +1061,7 @@ Pour ce faire il suffit de faire débuter le nom de l'élément par `___` (3 tir
 
 ## Arguments de la ligne de commande <a name="argument"></a>
 
-Une variable spéciale nommée `_ARGS` de type `Tableau` est disponible pour gérer des arguments de la ligne de commande. Ses éléments sont tous du type `Chaîne`
+Une constante spéciale nommée `_ARGS` de type `Tableau` est disponible pour gérer des arguments de la ligne de commande. Ses éléments sont tous du type `Chaîne`
 
 Exemple :
 
@@ -1090,7 +1090,7 @@ Par défaut `_ARGS[0]` contient le nom du programme **ALGO** courant. Dans notre
 
 ## Chemin vers le programme courant <a name="repertoire"></a>
 
-La variable `_REP` contient le chemin vers le programme courant.
+La constante `_REP` contient le chemin vers le programme courant.
 
 ## Programmes exécutables
 
