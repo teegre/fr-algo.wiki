@@ -974,12 +974,8 @@ Une **librairie** est un fichier qui peut contenir des variables, des structures
 
 La structure d'une librairie se présente comme suit :
 
-
-
 * `Librairie`
 * Déclarations
-  
-  
 
 Au besoin, si des variables doivent être initialisées ou si des ajustements sont nécessaires (comme par exemple remplir un tableau, appeler une fonction, etc.), on utilise le mot réservé `Initialise` :
 
@@ -1092,7 +1088,7 @@ Bonjour tout le monde !
 Par défaut `_ARGS[0]` contient le nom du programme **ALGO** courant. Dans notre exemple,
 `_ARGS[0]` est égal à `mon_programme.algo`.
 
-## Chemin vers le programme courant <a name="répertoire"></a>
+## Chemin vers le programme courant <a name="repertoire"></a>
 
 La variable `_REP` contient le chemin vers le programme courant.
 
@@ -1126,7 +1122,7 @@ Puis de changer les permissions du programme comme suit :
 
 [_ARGS](#argument)
 
-[_REP](#répertoire)
+[_REP](#repertoire)
 
 ### A
 
