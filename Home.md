@@ -9,8 +9,7 @@ Les <u>mots reservés</u> sont <u>sensibles à la casse</u> et aux <u>accents</u
 `Debut`, `debut`, `Début` seront traîtés différemment par l'interpréteur.
 En effet, si `Début` est un mot reservé indiquant le commencement d'un programme **ALGO**, `Debut` et `debut` sont considérés comme des <u>variables</u>.
 
-Il est à noter que **chaque instruction d'un programme ALGO**, **doit être suivie d'un retour à la ligne** et les éventuels sauts
-de ligne après le mot réservé `Fin` provoquent une erreur de syntaxe.
+Il est à noter que **chaque instruction d'un programme ALGO**, **doit être suivie d'un retour à la ligne**.
 
 ### Commentaires
 
@@ -32,7 +31,7 @@ Fin
 
 ### Booléen
 
-`VRAI ou FAUX`
+`VRAI`, `FAUX`
 
 ### Entier
 
@@ -121,7 +120,7 @@ n
 
 `Constante Inople 12`
 
-## Affectation
+### Affectation
 
 La valeur d'une constante ne peut évidemment pas être modifiée.
 
