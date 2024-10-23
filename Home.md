@@ -1106,12 +1106,6 @@ suivante en en-tête :
 Puis de changer les permissions du programme comme suit :
 `chmod +x mon_programme.algo`
 
-## Désinstallation
-
-**Êtes-vous sûr de vouloir désinstaller FR-ALGO ?**
-
-`$ pipx uninstall fralgo`
-
 ## Index des mots reservés et fonctions prédéfinies
 
 ### -
