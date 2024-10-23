@@ -312,7 +312,7 @@ p1.nom
 # Wick
 ```
 
-## Opérateurs <a name="opérateur"></a>
+## Opérateurs <a name="operateur"></a>
 
 ### Opérations
 
@@ -365,7 +365,7 @@ a < b
 a <= b
 ```
 
-### Opérateurs binaires <a name="opérateur_binaire"></a>
+### Opérateurs binaires <a name="operateur_binaire"></a>
 
 ```
 # Et
@@ -500,7 +500,7 @@ i Suivant
 
 ## Fonctions prédéfinies
 
-### Manipulation de chaînes de caractères <a name="chaîne"></a>
+### Manipulation de chaînes de caractères <a name="chaine"></a>
 
 ```
 # 'Longueur' renvoie la longueur d'une chaîne de caractères.
@@ -767,7 +767,7 @@ factorielle(10)
 # 3628800
 ```
 
-## Procédures <a name="procédure"></a>
+## Procédures <a name="procedure"></a>
 
 ### Déclaration
 
@@ -1106,19 +1106,19 @@ Puis de changer les permissions du programme comme suit :
 
 ### -
 
-[%](#opérateur)
+[%](#operateur)
 
-[&](#opérateur)
+[&](#operateur)
 
-[*](#opérateur)
+[*](#operateur)
 
-[+](#opérateur)
+[+](#operateur)
 
-[-](#opérateur)
+[-](#operateur)
 
-[/](#opérateur)
+[/](#operateur)
 
-[^](#opérateur)
+[^](#operateur)
 
 [_ARGS](#argument)
 
@@ -1142,7 +1142,7 @@ Puis de changer les permissions du programme comme suit :
 
 ### C
 
-[Car](#chaîne)
+[Car](#chaine)
 
 [Caractère](#type)
 
@@ -1152,15 +1152,15 @@ Puis de changer les permissions du programme comme suit :
 
 [Clefs](#fonctions_table)
 
-[CodeCar](#chaîne)
+[CodeCar](#chaine)
 
 ### D
 
-[DP](#opérateur)
+[DP](#operateur)
 
 [Dormir](#autre)
 
-[Droite](#chaîne)
+[Droite](#chaine)
 
 [Début](#programme)
 
@@ -1170,7 +1170,7 @@ Puis de changer les permissions du programme comme suit :
 
 [en (mode d'ouverture)](#fichier)
 
-[ET](#opérateur_binaire)
+[ET](#operateur_binaire)
 
 [Ecrire](#lire)
 
@@ -1186,7 +1186,7 @@ Puis de changer les permissions du programme comme suit :
 
 [Existe](#fonctions_table)
 
-[Extraire](#chaîne)
+[Extraire](#chaine)
 
 ### F
 
@@ -1196,7 +1196,7 @@ Puis de changer les permissions du programme comme suit :
 
 [Fin](#programme)
 
-[FinProcédure](#procédure)
+[FinProcédure](#procedure)
 
 [FinSi](#test)
 
@@ -1208,7 +1208,7 @@ Puis de changer les permissions du programme comme suit :
 
 ### G
 
-[Gauche](#chaîne)
+[Gauche](#chaine)
 
 ### I
 
@@ -1226,11 +1226,11 @@ Puis de changer les permissions du programme comme suit :
 
 [LireFichier](#fichier)
 
-[Longueur](#chaîne)
+[Longueur](#chaine)
 
 ### N
 
-[NON](#opérateur_binaire)
+[NON](#operateur_binaire)
 
 [Numérique](#type)
 
@@ -1238,9 +1238,9 @@ Puis de changer les permissions du programme comme suit :
 
 ### O
 
-[OU](#opérateur_binaire)
+[OU](#operateur_binaire)
 
-[OUX](#opérateur_binaire)
+[OUX](#operateur_binaire)
 
 [Ouvrir](#fichier)
 
@@ -1252,7 +1252,7 @@ Puis de changer les permissions du programme comme suit :
 
 [Pour](#pour)
 
-[Procédure](#procédure)
+[Procédure](#procedure)
 
 ### Q
 
@@ -1290,9 +1290,9 @@ Puis de changer les permissions du programme comme suit :
 
 [TempsUnix](#autre)
 
-[Terminer](#procédure)
+[Terminer](#procedure)
 
-[Trouve](#chaîne)
+[Trouve](#chaine)
 
 [Type](#type)
 
@@ -1303,4 +1303,3 @@ Puis de changer les permissions du programme comme suit :
 [Variable](#variable)
 
 [Variables](#variable)
-
