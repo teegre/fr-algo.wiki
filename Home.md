@@ -936,8 +936,8 @@ Tableau T1[4] en Chaîne
 Tableau T2[4] en Entier
 
 Début
-  T1[] <- "A", "B", "C", "D", "A"
-  T2[] <- 1, 2, 1, 3, 1
+  T1 <- ["A", "B", "C", "D", "A"]
+  T2 <- [1, 2, 1, 3, 1]
   Ecrire "T1 contient", Compte(T1, "A"), "fois la lettre A."
   Ecrire "T2 contient", Compte(T2, 1), "fois le chiffre 1."
 Fin
@@ -962,7 +962,7 @@ T2 contient 3 fois le chiffre 1.
 
 ### Maximum
 
-* Déclaration de variables, de constantes de tableaux, de structures...
+* Déclaration de variables, de constantes, de tableaux, de structures...
 * Déclaration de fonctions, de procédures...
 * `Début`
 * Instructions
@@ -978,8 +978,6 @@ La structure d'une librairie se présente comme suit :
 * Déclarations
 
 Au besoin, si des variables doivent être initialisées ou si des ajustements sont nécessaires (comme par exemple remplir un tableau, appeler une fonction, etc.), on utilise le mot réservé `Initialise` :
-
-
 
 * `Librairie`
 * Déclarations
@@ -1055,7 +1053,7 @@ Fin
 
 ### Eléments privés
 
-Il est parfois souhaitable que l'accès à une fonction, une procédure une variable ou une constante soit limité à la librairie à laquelle elle appartient.
+Il est parfois souhaitable que l'accès à une fonction, une procédure, une variable ou une constante soit limité à la librairie à laquelle elle appartient.
 
 Pour ce faire il suffit de faire débuter le nom de l'élément par `___` (3 tirets de soulignement).
 
@@ -1087,6 +1085,8 @@ Bonjour tout le monde !
 
 Par défaut `_ARGS[0]` contient le nom du programme **ALGO** courant. Dans notre exemple,
 `_ARGS[0]` est égal à `mon_programme.algo`.
+
+Note : la constante `_ARGS` n'est pas disponible dans l'environnement interactif.
 
 ## Chemin vers le programme courant <a name="repertoire"></a>
 
