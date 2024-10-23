@@ -123,7 +123,7 @@ n
 
 ## Affectation
 
-La valeur d'un constante ne peut évidemment pas être modifiée.
+La valeur d'une constante ne peut évidemment pas être modifiée.
 
 ```
 Inople ← 13
