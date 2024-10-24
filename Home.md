@@ -717,6 +717,19 @@ FinFonction
 # Exemple :
 TempsUnix()
 # 1714070687.823757
+
+# 'TailleTerm' retourne un tableau contenant le nombre de lignes
+# et le nombre de colonnes du terminal.
+# Exemple :
+TailleTerm()
+# [55, 96]
+# Le terminal courant dispose de 55 lignes et 96 colonnes.
+
+# 'CurPos' retourne la position du curseur dans le terminal.
+# Exemple :
+CurPos()
+# [15, 1]
+# Le curseur est situé à la ligne 15 et à la colonne 1.
 ```
 
 ## Fonctions <a name="fonction"></a>
@@ -1154,6 +1167,8 @@ Puis de changer les permissions du programme comme suit :
 
 [CodeCar](#chaine)
 
+[CurPos](#autre)
+
 ### D
 
 [DP](#operateur)
@@ -1287,6 +1302,8 @@ Puis de changer les permissions du programme comme suit :
 [Tableaux](#tableau)
 
 [Taille](#fonction_tableau)
+
+[TailleTerm](#autre)
 
 [TempsUnix](#autre)
 
