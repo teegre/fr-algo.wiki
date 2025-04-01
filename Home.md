@@ -114,7 +114,7 @@ n
 # 1.0
 ```
 
-## Constantes
+## Constantes <a name="constantes"></a>
 
 ### Déclaration
 
@@ -227,6 +227,7 @@ T
 ### Différence entre taille et longueur d'un tableau
 
 La taille d'un tableau correspond au nombre d'éléments qu'il peut contenir :
+
 ```
 Tableau T[3] en Entier
 Taille(T) = 4
@@ -234,6 +235,7 @@ Taille(T) = 4
 ```
 
 La longueur d'un tableau correspond au nombre d'éléments non vides qu'il contient :
+
 ```
 Tableau T[3] en Entier
 Longueur(T) = 0
@@ -498,6 +500,51 @@ i Suivant
 # 2
 ```
 
+### Sortir <a name="sortir"></a>
+
+L'instruction `Sortir` permet d'interrompre le déroulement d'une boucle :
+
+```
+i ← 1
+TantQue VRAI
+  Si i = 9 Alors
+    Sortir
+  Fin
+  Ecrire i
+  i ← i + 1
+FinTantQue
+
+# 1
+# 2
+# 3
+# 4
+# 5
+# 6
+# 7
+# 8
+```
+
+### Continuer <a name="continuer"></a>
+
+L’instruction `Continuer` permet de passer une partie d’une boucle :
+
+```
+Pour i ← 1 à 8
+  Si i = 5 Alors
+    Continuer
+  FinSi
+  Ecrire i
+i Suivant
+
+# 1
+# 2
+# 3
+# 4
+# 6
+# 7
+# 8
+```
+
 ## Fonctions prédéfinies
 
 ### Manipulation de chaînes de caractères <a name="chaine"></a>
@@ -606,6 +653,9 @@ Numérique("1.23")
 
 Numérique(1)
 # 1.0
+
+Booléen(1)
+# VRAI
 ```
 
 ### Obtenir le type de données <a name="type"></a>
@@ -643,10 +693,14 @@ Taille(t)
 
 # Dans le cas d'un tableau multidimensionnel, 'Taille' retourne
 # un tableau contenant les tailles de chaque sous-tableau.
-Tableau t2[7,7]
+Tableau t2[7,7] en Entier
 Taille(t2)
 # [8, 8]
 
+# 'Longueur' renvoie le nombre d'éléments non vides.
+t2[0,0] ← 1
+Longueur(t2)
+# 1
 ```
 
 ### Tables <a name="fonctions_table"></a>
@@ -717,6 +771,25 @@ FinFonction
 # Exemple :
 TempsUnix()
 # 1714070687.823757
+
+# 'ZoneHoraire' retourne la zone horaire du système sous la forme d'une Chaîne
+# Exemple 1:
+ZoneHoraire()
+# +0100
+
+# Exemple 2 :
+ZoneHoraire(TempsUnix())
+# +0200
+Si un "unix timestamp" est fourni en paramètre, 'ZoneHoraire' ajoute automatiquement
+une heure si l'heure d'été avait cours à la date donnée.
+
+# 'ZoneHoraireTxt'
+# Renvoie le code de la zone horaire.
+# Exemple :
+ZoneHoraireTxt()
+# CET
+ZoneHoraireTxt(TempsUnix())
+# CEST
 
 # 'TailleTerm' retourne un tableau contenant le nombre de lignes
 # et le nombre de colonnes du terminal.
@@ -1070,6 +1143,39 @@ Il est parfois souhaitable que l'accès à une fonction, une procédure, une var
 
 Pour ce faire il suffit de faire débuter le nom de l'élément par `___` (3 tirets de soulignement).
 
+**Attention : à partir de la version** `0.12.0b1`**, il faut utiliser le caractère** `@` **!**
+
+Exemple :
+
+```
+# Librairie 'lib.algo'
+Librairie
+ Constante @MaConstante 12345
+
+Initialise
+  # Affiche la valeur de @MaConstante
+  Ecrire "Accès à '@MaConstante' depuis 'lib.algo' :", @MaConstante
+
+# Programme principal 'prog.algo'
+Importer "lib"
+
+Début
+  Ecrire "Accès à '@MaConstante' depuis 'prog.algo' : "
+  # Génére une erreur
+  Ecrire lib:@MaConstante
+Fin
+```
+
+Ainsi, lors de l'exécution de `prog.algo` on obtient :
+
+```
+$ fralgo prog.algo
+Accès à '@MaConstante' depuis 'lib.algo' : 12345
+Accès à '@MaConstante' depuis 'prog.algo' :
+*** Accès à un symbole privé
+*** Ligne 7
+```
+
 ## Arguments de la ligne de commande <a name="argument"></a>
 
 Une constante spéciale nommée `_ARGS` de type `Tableau` est disponible pour gérer des arguments de la ligne de commande. Ses éléments sont tous du type `Chaîne`
@@ -1166,6 +1272,10 @@ Puis de changer les permissions du programme comme suit :
 [Clefs](#fonctions_table)
 
 [CodeCar](#chaine)
+
+[Constante](#constantes)
+
+[Continuer](#continuer)
 
 [CurPos](#autre)
 
@@ -1286,6 +1396,8 @@ Puis de changer les permissions du programme comme suit :
 [Sinon](#test)
 
 [SinonSi](#test)
+
+[Sortir](#sortir)
 
 [Structure](#structure)
 
