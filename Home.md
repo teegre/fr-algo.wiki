@@ -27,6 +27,20 @@ Fin
 
 **Les commentaires en fin de ligne ne sont pas acceptés.**
 
+### Déclarations sur plusieurs lignes <a name="multi_lignes"></a>
+
+Les déclarations sur plusieurs lignes doivent se terminer par `\\` comme indiqué dans l'exemple ci-dessous :
+
+```
+Constante COULEURS [                 \\
+  039, 038, 044, 043, 049, 048, 084, \\
+  083, 119, 118, 154, 148, 184, 178, \\
+  214, 208, 209, 203, 204, 198, 199, \\
+  163, 164, 128, 129, 093, 099, 063, \\
+  069, 033                           \\
+]
+```
+
 ## Types de données  <a name="type"></a>
 
 ### Booléen
@@ -1238,6 +1252,8 @@ Puis de changer les permissions du programme comme suit :
 [/](#operateur)
 
 [^](#operateur)
+
+[\\](#multi_lignes)
 
 [_ARGS](#argument)
 
