@@ -194,7 +194,7 @@ Type(u)
 # Tableau[] en Entier
 ```
 
-### Affectation d'un tableau à un autre tableau de même dimension :
+### Affectation d'un tableau à un autre tableau de mêmes dimensions :
 
 ```
 u <- t
