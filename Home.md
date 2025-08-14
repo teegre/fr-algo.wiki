@@ -957,7 +957,7 @@ y
 
 z
 # Mais pas celle de z :
-# 177
+# 777
 ```
 
 ## Le type `Quelconque` <a name="quelconque"></a>
