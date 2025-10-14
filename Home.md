@@ -817,6 +817,12 @@ TailleTerm()
 CurPos()
 # [15, 1]
 # Le curseur est situé à la ligne 15 et à la colonne 1.
+
+# 'Commande'
+# Exécute une commande du shell.
+# Exemple :
+Commande("date")
+# mar. 14 oct. 2025 18:15:06 CEST
 ```
 
 ## Fonctions <a name="fonction"></a>
@@ -1288,6 +1294,8 @@ Puis de changer les permissions du programme comme suit :
 [Clefs](#fonctions_table)
 
 [CodeCar](#chaine)
+
+[Commande](#autre)
 
 [Constante](#constantes)
 
